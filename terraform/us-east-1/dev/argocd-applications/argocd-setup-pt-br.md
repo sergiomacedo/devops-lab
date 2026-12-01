@@ -24,7 +24,7 @@ Abra a interface do ArgoCD em um navegador pelo endereço `https://argocd.local`
 
 ### 3. Obter a chave de API
 
-Após acessar como `admin`, abra **Accounts**, selecione a conta `devops-lab` criada em [argocd.tf](../k8s-platform/argocd.tf) e gere um novo token.
+Após acessar como `admin`, abra **Settings -> Accounts**, selecione a conta `devops-lab` criada em [argocd.tf](../k8s-platform/argocd.tf) e gere um novo token.
 
 ### 4. Configurar o provider no arquivo `tf_config.tf`
 
