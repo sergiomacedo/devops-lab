@@ -44,7 +44,7 @@ There are two approaches to configuring application management in a production e
 - Each application in ArgoCD points to its own repository and retrieves all of its configuration from that repository.
 - All application configurations, including Helm `values.yaml` files, are stored in a single repository.
 
-The first approach is easier to maintain, but ArgoCD has historically encountered scaling problems when more than 50 applications point to different repositories. The second approach is more stable as the number of applications grows, but it is more complex to configure reliably, especially when updating application image versions.
+The first approach is better to give developer teams autonomy, but ArgoCD has historically encountered scaling problems when more than 50 applications point to different repositories. The second approach is more stable as the number of applications grows, but it is more complex to configure reliably, especially when updating application image versions.
 
 This configuration creates a sample ArgoCD `Application` resource through Terraform and points it to another directory inside this repository, where the application configuration will be stored.
 

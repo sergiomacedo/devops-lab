@@ -44,7 +44,7 @@ Há duas abordagens para configurar o gerenciamento de aplicações em um ambien
 - Cada aplicação no ArgoCD aponta para o próprio repositório e obtém todas as suas configurações dessa origem.
 - Todas as configurações das aplicações, incluindo os arquivos Helm `values.yaml`, são armazenadas em um único repositório.
 
-A primeira abordagem é mais fácil de manter, mas o ArgoCD historicamente apresentou problemas de escalabilidade com mais de 50 aplicações apontando para repositórios diferentes. A segunda abordagem é mais estável à medida que o número de aplicações cresce, mas é mais complexa de configurar de forma confiável, especialmente ao atualizar as versões das imagens das aplicações.
+A primeira abordagem é melhor para dar autonomia aos times de desenvolvimento, mas o ArgoCD historicamente apresentou problemas de escalabilidade com mais de 50 aplicações apontando para repositórios diferentes. A segunda abordagem é mais estável à medida que o número de aplicações cresce, mas é mais complexa de configurar de forma confiável, especialmente ao atualizar as versões das imagens das aplicações.
 
 Esta configuração cria uma instância de exemplo do recurso `Application` do ArgoCD por meio do Terraform e aponta o recurso para outro diretório dentro deste repositório, onde a configuração da aplicação será armazenada.
 
