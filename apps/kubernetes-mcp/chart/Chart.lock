@@ -1,6 +1,0 @@
-dependencies:
-- name: toolhive-config
-  repository: file://../../toolhive-config/chart/
-  version: 0.1.0
-digest: sha256:d1bb6a16759b205673ad3f244395dacfaed9380639b25bcf098567a6662383ef
-generated: "2026-12-02T19:24:36.945127362-03:00"
