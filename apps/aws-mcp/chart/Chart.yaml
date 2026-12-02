@@ -4,7 +4,7 @@ description: A Helm chart for Kubernetes
 type: application
 version: 0.1.0
 appVersion: "0.1.0"
-#dependencies:
-#  - name: toolhive-operator
-#    version: ">= 0.1.0"
-#    repository: file://../../toolhive-operator/chart/
+dependencies:
+  - name: toolhive-config
+    version: ">= 0.1.0"
+    repository: file://../../toolhive-config/chart/
