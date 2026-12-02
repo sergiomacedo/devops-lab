@@ -46,8 +46,16 @@ Há duas abordagens para configurar o gerenciamento de aplicações em um ambien
 
 A primeira abordagem é melhor para dar autonomia aos times de desenvolvimento, mas o ArgoCD historicamente apresentou problemas de escalabilidade com mais de 50 aplicações apontando para repositórios diferentes. A segunda abordagem é mais estável à medida que o número de aplicações cresce, mas é mais complexa de configurar de forma confiável, especialmente ao atualizar as versões das imagens das aplicações.
 
-Esta configuração cria uma instância de exemplo do recurso `Application` do ArgoCD por meio do Terraform e aponta o recurso para outro diretório dentro deste repositório, onde a configuração da aplicação será armazenada.
-
 Esta instância do ArgoCD foi configurada para trabalhar com o cluster Kubernetes provisionado. Consulte a documentação do ArgoCD para aprender como conectar clusters adicionais.
 
 Neste laboratório, seguiremos a segunda abordagem, adicionando os valores de cada aplicação no diretório `apps/` deste mesmo repositório.
+
+## Recursos `Application` do ArgoCD criados
+
+Os seguintes recursos `Application` do ArgoCD são criados com o provider Terraform do ArgoCD:
+
+- **`sample-nginx-dev`**: implanta a aplicação nginx de exemplo.
+- **`toolhive-crds-dev`**: implanta os CRDs do ToolHive.
+- **`toolhive-operator-dev`**: implanta o operador ToolHive.
+
+A origem de todas essas aplicações está dentro deste mesmo repositório: cada recurso aponta para seu chart Helm no diretório `devops-lab/apps`.

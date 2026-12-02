@@ -46,8 +46,16 @@ There are two approaches to configuring application management in a production e
 
 The first approach is better to give developer teams autonomy, but ArgoCD has historically encountered scaling problems when more than 50 applications point to different repositories. The second approach is more stable as the number of applications grows, but it is more complex to configure reliably, especially when updating application image versions.
 
-This configuration creates a sample ArgoCD `Application` resource through Terraform and points it to another directory inside this repository, where the application configuration will be stored.
+In this laboratory we'll follow the second approach, adding the values for each application under directory `apps/` in this same repository.
 
 This ArgoCD instance is configured to work with the provisioned Kubernetes cluster. Consult the ArgoCD documentation to learn how to connect additional clusters.
 
-In this laboratory we'll follow the second approach, adding the values for each application under directory `apps/` in this same repository.
+## ArgoCD `Application` resources created
+
+The following ArgoCD `Application` resources are created with the ArgoCD Terraform provider:
+
+- **`sample-nginx-dev`**: deploys the simple nginx application.
+- **`toolhive-crds-dev`**: deploys ToolHive's CRDs.
+- **`toolhive-operator-dev`**: deploys the ToolHive operator.
+
+The source for all these applications is inside this same repository: each resource points to its Helm chart under the `devops-lab/apps` directory.
