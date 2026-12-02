@@ -1,0 +1,8 @@
+# Default values for toolhive-config.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+toolhive-config:
+  mcpServerName: kubernetes-mcp
+  imageName: ghcr.io/containers/kubernetes-mcp-server
+  imageTag: v0.0.63

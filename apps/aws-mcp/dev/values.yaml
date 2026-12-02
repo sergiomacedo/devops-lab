@@ -1,0 +1,3 @@
+toolhive-config:
+  mcpServerName: kubernetes-mcp-dev
+  resources: null

@@ -1,0 +1,8 @@
+# Default values for toolhive-config.
+# This is a YAML-formatted file.
+# Declare variables to be passed into your templates.
+
+toolhive-config:
+  mcpServerName: aws-mcp
+  imageName: public.ecr.aws/awslabs-mcp/awslabs/aws-api-mcp-server
+  imageTag: latest
