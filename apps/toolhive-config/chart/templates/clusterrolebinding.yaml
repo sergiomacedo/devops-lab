@@ -1,0 +1,17 @@
+{{- $serviceAccount := default .Values.mcpServerName .Values.mcpServiceAccount }}
+{{- $clusterRole := default (printf "%s-view" .Values.mcpServerName) .Values.mcpClusterRole }}
+{{- $clusterRoleBinding := default (printf "%s-view" .Values.mcpServerName) .Values.mcpClusterRoleBinding }}
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: {{ $clusterRoleBinding }}
+  labels:
+    {{- include "toolhive-config.labels" . | nindent 4 }}
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: {{ $clusterRole }}
+subjects:
+  - kind: ServiceAccount
+    name: {{ $serviceAccount }}
+    namespace: {{ .Release.Namespace }}

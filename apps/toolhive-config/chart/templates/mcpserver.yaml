@@ -1,0 +1,17 @@
+{{- $serviceAccount := default .Values.mcpServerName .Values.mcpServiceAccount }}
+{{- $imageName := default (printf "ghcr.io/containers/%s-server" .Values.mcpServerName) .Values.imageName }}
+apiVersion: toolhive.stacklok.dev/v1beta1
+kind: MCPServer
+metadata:
+  name: {{ .Values.mcpServerName }}
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "toolhive-config.labels" . | nindent 4 }}
+spec:
+  image: "{{ $imageName }}:{{ .Values.imageTag }}"
+  transport: streamable-http
+  proxyPort: {{ .Values.proxyPort }}
+  mcpPort: {{ .Values.mcpPort }}
+  serviceAccount: {{ $serviceAccount }}
+  resources:
+    {{- toYaml .Values.resources | nindent 4 }}
