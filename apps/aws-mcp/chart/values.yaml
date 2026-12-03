@@ -17,6 +17,7 @@ toolhive-config:
       value: no-auth
   podTemplateSpec:
     container:
+      - name: mcp
         volumeMounts:
           - name: tmp
             mountPath: /tmp
