@@ -15,3 +15,8 @@ spec:
   serviceAccount: {{ $serviceAccount }}
   resources:
     {{- toYaml .Values.resources | nindent 4 }}
+  {{- with .Values.podTemplateSpec }}
+  podTemplateSpec:
+    spec:
+      {{- toYaml . | nindent 6 }}
+  {{- end }}
