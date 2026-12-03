@@ -13,6 +13,10 @@ spec:
   proxyPort: {{ .Values.proxyPort }}
   mcpPort: {{ .Values.mcpPort }}
   serviceAccount: {{ $serviceAccount }}
+  {{- with .Values.env }}
+  env:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
   resources:
     {{- toYaml .Values.resources | nindent 4 }}
   {{- with .Values.podTemplateSpec }}

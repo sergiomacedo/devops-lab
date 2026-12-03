@@ -3,6 +3,24 @@
 # Declare variables to be passed into your templates.
 
 toolhive-config:
+  proxyPort: 8080
+  mcpPort: 8000
   mcpServerName: aws-mcp
   imageName: public.ecr.aws/awslabs-mcp/awslabs/aws-api-mcp-server
   imageTag: latest
+  env:
+    - name: HOME
+      value: /tmp
+    - name: AWS_API_MCP_TRANSPORT
+      value: streamable-http
+    - name: AUTH_TYPE
+      value: no-auth
+  podTemplateSpec:
+    container:
+        volumeMounts:
+          - name: tmp
+            mountPath: /tmp
+    volumes:
+      - name: tmp
+        emptyDir:
+          sizeLimit: 500Mi

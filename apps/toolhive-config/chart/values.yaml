@@ -23,3 +23,5 @@ resources:
 
 podTemplateSpec: {}
 
+env: []
+
