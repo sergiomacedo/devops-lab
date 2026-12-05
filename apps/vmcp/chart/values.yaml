@@ -1,2 +1,8 @@
 groupName: mcp-dev
 vmcpName: mcp-gateway-dev
+
+ingress:
+  enabled: false
+  className: traefik
+  host: mcp.local
+  servicePort: 4483

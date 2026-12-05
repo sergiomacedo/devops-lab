@@ -1,2 +1,5 @@
 groupName: mcp-dev
 vmcpName: mcp-gateway-dev
+
+ingress:
+  enabled: true
