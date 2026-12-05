@@ -8,6 +8,7 @@ toolhive-config:
   mcpServerName: aws-mcp
   imageName: public.ecr.aws/awslabs-mcp/awslabs/aws-api-mcp-server
   imageTag: latest
+  groupName: mcp-dev  
   env:
     - name: HOME
       value: /tmp
@@ -15,6 +16,12 @@ toolhive-config:
       value: streamable-http
     - name: AUTH_TYPE
       value: no-auth
+    - name: AWS_ACCESS_KEY_ID
+      value: floci
+    - name: AWS_SECRET_ACCESS_KEY
+      value: floci
+    - name: AWS_ENDPOINT_URL
+      value: http://172.17.0.1:4566
   podTemplateSpec:
     containers:
       - name: mcp
