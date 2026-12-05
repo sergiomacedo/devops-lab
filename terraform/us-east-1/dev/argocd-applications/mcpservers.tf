@@ -38,6 +38,12 @@ resource "argocd_application" "aws_mcp_dev" {
       sync_options = ["CreateNamespace=true"]
     }
   }
+
+  lifecycle {
+    ignore_changes = [
+      metadata[0].annotations,
+    ]
+  }
 }
 
 resource "argocd_application" "kubernetes_mcp_dev" {
@@ -79,6 +85,12 @@ resource "argocd_application" "kubernetes_mcp_dev" {
 
       sync_options = ["CreateNamespace=true"]
     }
+  }
+
+  lifecycle {
+    ignore_changes = [
+      metadata[0].annotations,
+    ]
   }
 }
 
@@ -128,5 +140,11 @@ resource "argocd_application" "vmcp_dev" {
 
       sync_options = ["CreateNamespace=true"]
     }
+  }
+
+  lifecycle {
+    ignore_changes = [
+      metadata[0].annotations,
+    ]
   }
 }
