@@ -181,3 +181,36 @@ rules:
       - get
       - list
       - watch
+  - apiGroups:
+      - apiextensions.k8s.io
+    resources:
+      - customresourcedefinitions
+      - customresourcedefinitions/status
+    verbs:
+      - get
+      - list
+      - watch
+  - apiGroups:
+      - argoproj.io
+    resources:
+      - applications
+      - applicationsets
+      - appprojects
+      - clusters
+      - clusterrevisions
+      - revisions
+    verbs:
+      - get
+      - list
+      - watch
+  - apiGroups:
+      - toolhive.toolhive.dev
+    resources:
+      - mcpserverclusters
+      - mcpserverclustermembers
+      - mcpserverclusters/status
+      - mcpserverclustermembers/status
+    verbs:
+      - get
+      - list
+      - watch
