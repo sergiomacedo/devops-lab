@@ -25,7 +25,7 @@ resource "argocd_application" "sample-nginx-dev" {
         value_files = ["../dev/values.yaml"]
       }
     }
-    
+
     destination {
       server    = "https://kubernetes.default.svc"
       namespace = "default"

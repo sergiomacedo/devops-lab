@@ -65,7 +65,7 @@ resource "argocd_application" "toolhive_operator_dev" {
       path            = "apps/toolhive-operator/chart"
       target_revision = "HEAD"
       helm {
-        value_files = ["../dev/values.yaml"]
+        value_files  = ["../dev/values.yaml"]
         release_name = "toolhive-operator"
         values = yamlencode({
           crds = {
