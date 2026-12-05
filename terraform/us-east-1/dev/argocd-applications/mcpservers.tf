@@ -85,6 +85,8 @@ resource "argocd_application" "kubernetes_mcp_dev" {
 # Single aggregated endpoint (Virtual MCP Server) in front of aws-mcp-dev and kubernetes-mcp-dev.
 # Contains the MCPGroup + VirtualMCPServer. Both backend charts must set
 # spec.groupRef.name = "mcp-dev" on their MCPServer for discovery to work.
+
+# Disclaimer: Vibecoded
 resource "argocd_application" "vmcp_dev" {
   depends_on = [
     argocd_application.aws_mcp_dev,
