@@ -1,0 +1,5 @@
+apiVersion: v2
+name: vmcp
+description: MCPGroup + VirtualMCPServer aggregating the dev MCP servers
+type: application
+version: 0.1.0

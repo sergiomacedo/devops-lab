@@ -1,0 +1,20 @@
+apiVersion: toolhive.stacklok.dev/v1beta1
+kind: VirtualMCPServer
+metadata:
+  name: {{ .Values.vmcpName }}
+  namespace: {{ .Release.Namespace }}
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
+spec:
+  incomingAuth:
+    type: anonymous
+  outgoingAuth:
+    source: inline
+  serviceType: ClusterIP
+  groupRef:
+    name: {{ .Values.groupName }}
+  config:
+    aggregation:
+      conflictResolution: prefix
+      conflictResolutionConfig:
+        prefixFormat: '{workload}_'

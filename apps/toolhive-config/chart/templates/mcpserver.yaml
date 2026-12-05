@@ -13,6 +13,10 @@ spec:
   proxyPort: {{ .Values.proxyPort }}
   mcpPort: {{ .Values.mcpPort }}
   serviceAccount: {{ $serviceAccount }}
+  {{- with .Values.groupName }}
+  groupRef:
+    name: {{ . }}
+  {{- end }}
   {{- with .Values.env }}
   env:
     {{- toYaml . | nindent 4 }}
