@@ -3,7 +3,7 @@
 # Declare variables to be passed into your templates.
 
 toolhive-config:
-  proxyPort: 8000
+  proxyPort: 8080
   mcpPort: 8000
   mcpServerName: aws-mcp
   imageName: public.ecr.aws/awslabs-mcp/awslabs/aws-api-mcp-server
