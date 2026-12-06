@@ -14,7 +14,9 @@ O provider `kubernetes` utiliza informações do arquivo de estado para gerencia
 
 Como este ambiente utiliza o **Floci**, o provider `kubernetes` deve usar a mesma role IAM que o provider `aws.manager` utilizou durante a criação do cluster. Em produção, essa role normalmente é associada a um sistema específico de CI/CD e a um grupo restrito de administradores.
 
-## Aplicações instaladas
+## Aplicações de Plataforma instaladas
+
+Essas são consideradas "Aplicações de Plataforma" pois constituem a base para instalar qualquer outra aplicação no cluster utilizando a abordagem GitOps.
 
 ### Traefik
 

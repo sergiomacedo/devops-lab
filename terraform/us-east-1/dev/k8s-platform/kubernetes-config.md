@@ -14,7 +14,9 @@ The `kubernetes` provider uses information from the state file to manage infrast
 
 Because this environment uses **Floci**, the `kubernetes` provider must use the same IAM role as the `aws.manager` provider used during cluster creation. In production, this role is typically associated with a specific CI/CD system and a restricted group of administrators.
 
-## Installed Applications
+## Installed Platform Applications
+
+These are considered "Platform Applications" as they are the base for installing any other application on the cluster using the GitOps approach.
 
 ### Traefik
 
@@ -52,3 +54,7 @@ To access it from your browser, you must add this line to your `/etc/hosts`, upd
 
 
 **Disclaimer:** Insecure configurations are used for these applications. This setup is for demonstration and laboratory purposes only and must not be used as-is in production.
+
+## Application Deployment Tools
+
+ArgoCD and Flux are the two main tools for deploying applications following the GitOps approach. ArgoCD is better suited when developers need access to their application details and you can't provide direct cluster access to them.
