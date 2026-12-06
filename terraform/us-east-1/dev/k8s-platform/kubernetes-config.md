@@ -54,7 +54,3 @@ To access it from your browser, you must add this line to your `/etc/hosts`, upd
 
 
 **Disclaimer:** Insecure configurations are used for these applications. This setup is for demonstration and laboratory purposes only and must not be used as-is in production.
-
-## Application Deployment Tools
-
-ArgoCD and Flux are the two main tools for deploying applications following the GitOps approach. ArgoCD is better suited when developers need access to their application details and you can't provide direct cluster access to them.
