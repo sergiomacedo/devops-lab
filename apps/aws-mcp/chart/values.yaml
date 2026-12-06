@@ -22,6 +22,10 @@ toolhive-config:
       value: floci
     - name: AWS_ENDPOINT_URL
       value: http://172.17.0.1:4566
+    - name: AWS_API_MCP_HOST
+      value: 0.0.0.0
+    - name: AWS_API_MCP_ALLOWED_HOSTS
+      value: '*'
   podTemplateSpec:
     containers:
       - name: mcp
