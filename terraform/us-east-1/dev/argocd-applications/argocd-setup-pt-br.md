@@ -1,5 +1,7 @@
 # Configuração do ArgoCD
 
+O ArgoCD e o Flux são as duas principais ferramentas para implantar aplicações seguindo a abordagem GitOps. O ArgoCD é mais adequado quando os desenvolvedores precisam acessar os detalhes de suas aplicações e não é possível fornecer acesso direto ao cluster.
+
 ## Recuperação de credenciais e informações de acesso
 
 Siga os passos abaixo para recuperar a senha padrão do administrador e configurar o provider do ArgoCD.
@@ -57,5 +59,8 @@ Os seguintes recursos `Application` do ArgoCD são criados com o provider Terraf
 - **`sample-nginx-dev`**: implanta a aplicação nginx de exemplo.
 - **`toolhive-crds-dev`**: implanta os CRDs do ToolHive.
 - **`toolhive-operator-dev`**: implanta o operador ToolHive.
+- **`aws_mcp_dev`**: implanta um MCP para a API da AWS e comandos da AWS CLI.
+- **`kubernetes_mcp_dev`**: implanta um MCP para interagir com o cluster.
+- **`vmcp_dev`**: implanta um gateway MCP para expor ambos os MCPs por meio de um único endpoint.
 
 A origem de todas essas aplicações está dentro deste mesmo repositório: cada recurso aponta para seu chart Helm no diretório `devops-lab/apps`.
