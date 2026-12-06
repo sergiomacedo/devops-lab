@@ -204,12 +204,18 @@ rules:
       - list
       - watch
   - apiGroups:
-      - toolhive.toolhive.dev
+      - toolhive.stacklok.dev
     resources:
-      - mcpserverclusters
-      - mcpserverclustermembers
-      - mcpserverclusters/status
-      - mcpserverclustermembers/status
+      - mcpgroups
+      - mcpgroups/status
+      - mcpremoteproxies
+      - mcpremoteproxies/status
+      - mcpserverentries
+      - mcpserverentries/status
+      - mcpservers
+      - mcpservers/status
+      - virtualmcpservers
+      - virtualmcpservers/status
     verbs:
       - get
       - list
