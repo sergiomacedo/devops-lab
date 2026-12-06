@@ -12,5 +12,4 @@ The following files contain setup guides:
 *   Terraform/Tofu Initial Setup [(en)](./terraform/initial-setup.md)[(pt-br)](./terraform/initial-setup-pt-br.md)
 *   Directory Structure and first resources creation [(en)](./terraform/structure.md)[(pt-br)](./terraform/structure-pt-br.md)
 *   Kubernetes Configuration and Platform Applications Deployment [(en)](./terraform/us-east-1/dev/k8s-platform/kubernetes-config.md)[(pt-br)](./terraform/us-east-1/dev/k8s-platform/kubernetes-config-pt-br.md)
-- 
-- 
+* Deploying applications using ArgoCD[(en)](./terraform/us-east-1/dev/argocd-applications/argocd-setup.md)[(pt-br)](./terraform/us-east-1/dev/argocd-applications/argocd-setup-pt-br.md)
